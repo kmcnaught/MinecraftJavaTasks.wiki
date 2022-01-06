@@ -34,7 +34,7 @@ You will be working in the `EmojiEntity.java` file only. You only need to look i
 ## D - Adding some more behaviour
 1. There is a commented out block around line 105. Add this back in by removing the `/*` and `*/`. 
 2. Try it out, what happens when you fire an emoji at a pig? How about a sheep?
-3. You decide you would like to fire all entities into the air. Change the code to allow this. 
+3. You decide you would like to fire all types of entities into the air, not just pigs. Change the code to allow this. 
 4. You have a change of heart and decide that only adult entities deserve to be launched. Can you make this happen?
 _HINT: A LivingEntity has a `isChild()` method you can call which returns a boolean_
-5. What else might you do when an emoji hits an entity? Use the eclipse "suggest" function to try other methods you can call on the `livingEntity`. _HINT: type `livingEntity.set` then press "suggest" to find all the methods starting with the word `set...`_ 
+5. What else might you do when an emoji hits an entity? Use the eclipse "suggest" function to try other methods you can call on the `livingEntity`. _HINT: type `livingEntity.set` then press "suggest" to find all the methods starting with the word `set...`_. Have fun!
