@@ -5,6 +5,8 @@ We will practise:
 - changing control flow to tweak behaviour
 - using eclipse "suggest" to explore the methods we can call on an entity
 
+![image of emoji projectile being thrown](https://1.bp.blogspot.com/-5D5ft8BPr6E/X5PNgurmPWI/AAAAAAAAAz4/CBn30Gg7V88i9e8lTIEZgYa4I88IcuKjwCLcBGAsYHQ/w640-h360/mbe81a.png)
+
 # Intro 
 We are using a custom item which is based off a snowball. The EmojiEntity can be thrown like a snowball, randomly producing either a happy face projectile or a grumpy face projectile. When the projectile hits its target, it applies a potion effect. We will customise the behaviour that is executed when the item hits other entities. The code has been modified from the original MBE code so make sure you have the new files.
 
