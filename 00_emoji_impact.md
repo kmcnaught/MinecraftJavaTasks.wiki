@@ -24,8 +24,8 @@ You will be working in the `EmojiEntity.java` file only. You only need to look i
 4. Notice that the emoji is sometimes a happy face and sometimes a grumpy face.
 5. See what happens when it hits an animal. 
 
-## B - Debugging - explore the code
-1. Put a breakpoint in line 75 of EmojiEntity.java. This will pause the code when you manage to hit an entity with your emoji. Now go find an animal and throw emojis at it until you've successfully entered the debug view. 
+## B - Debugging - explore the existing code
+1. Put a breakpoint in line 79 of EmojiEntity.java. This will pause the code when you manage to hit an entity with your emoji. Now go find an animal and throw emojis at it until you've successfully entered the debug view. 
 2. Use "Step over" to execute each line one by one and inspect the variables. You do not need to understand all of them but you should try to figure out what they might be used for. Can you follow the flow of the code?
 3. Add another log using `System.out.println` to print out the effect that is applied
 4. Remove your breakpoint(s) and hit Play, check you can see the log in the console next time you hit an entity. Adding logs can be very useful when you are debugging.
