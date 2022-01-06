@@ -17,7 +17,7 @@ You will be working in the `EmojiEntity.java` file only. You only need to look i
 # Tasks
 ## A - Baseline - get started
 1. Get yourself into a creative world and find some Pigs, Sheep and other entities (you may need to spawn some yourself).
-2. Select the `MBE81a Throwable Emoji` item from the Miscellaneous tab in the inventory
+2. Select the `MBE81a Throwable Emoji` item from the Miscellaneous tab in the inventory (either the happy or grumpy one)
 3. Right click or "Use item" to throw it. 
 4. Notice that the emoji is sometimes a happy face and sometimes a grumpy face.
 5. See what happens when it hits an animal. 
