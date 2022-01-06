@@ -12,7 +12,7 @@ Debug the project in Eclipse for these tasks. You can pause (at breakpoints), ed
 
 You will be working in the `EmojiEntity.java` file only. You only need to look inside the `protected void onImpact(RayTraceResult rayTraceResult)` method.
 
-![screenshot showing EmojiEntity.java file in project hierarchy](images/emoji_entity_file.png)
+![screenshot showing EmojiEntity.java file in project hierarchy](images/emoji_entity_file.PNG)
 
 # Tasks
 ## A - Baseline - get started
