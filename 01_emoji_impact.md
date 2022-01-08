@@ -12,14 +12,15 @@ We are using a custom item which is based on the built-in snowball item. The Emo
 
 Debug the project in Eclipse for these tasks. Make sure Project -> Build automatically is selected. While working on this task, you can pause at breakpoints, edit the code and then hit Play to continue - you do not need to restart Minecraft when you make changes. 
 
+# Setup
+Copy [EmojiEntity.java](https://cdn.jsdelivr.net/gh/kmcnaught/MinecraftByExample@6ad9da51751eb63ee3e73021f7921b282c89465e/src/main/java/minecraftbyexample/mbe81_entity_projectile/EmojiEntity.java) and [EmojiItem.java](https://cdn.jsdelivr.net/gh/kmcnaught/MinecraftByExample@6ad9da51751eb63ee3e73021f7921b282c89465e/src/main/java/minecraftbyexample/mbe81_entity_projectile/EmojiItem.java) into this directory to replace the existing files:
+
+`MinecraftByExample/src/main/java/minecraftbyexample/mbe81_entity_projectile/`
+
 You will be working in the `EmojiEntity.java` file only. You only need to look inside the `protected void onImpact(RayTraceResult rayTraceResult)` method. This method gets called by Minecraft when the entity impacts something, and the `rayTraceResult` object contains information about what was hit.
 
 ![screenshot showing EmojiEntity.java file in project hierarchy](images/emoji_entity_file.PNG)
 
-# Setup
-Copy [EmojiEntity.java](https://cdn.jsdelivr.net/gh/kmcnaught/MinecraftByExample@6ad9da51751eb63ee3e73021f7921b282c89465e/src/main/java/minecraftbyexample/mbe81_entity_projectile/EmojiEntity.java) and [EmojiItem.java](https://cdn.jsdelivr.net/gh/kmcnaught/MinecraftByExample@6ad9da51751eb63ee3e73021f7921b282c89465e/src/main/java/minecraftbyexample/mbe81_entity_projectile/EmojiItem.java) into:
-
-MinecraftByExample/src/main/java/minecraftbyexample/mbe81_entity_projectile/EmojiEntity.java
 
 # Tasks
 ## A - Baseline - get started
