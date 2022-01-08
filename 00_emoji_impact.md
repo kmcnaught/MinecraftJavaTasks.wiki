@@ -8,13 +8,18 @@ We will practise:
 ![image of emoji projectile being thrown](https://1.bp.blogspot.com/-5D5ft8BPr6E/X5PNgurmPWI/AAAAAAAAAz4/CBn30Gg7V88i9e8lTIEZgYa4I88IcuKjwCLcBGAsYHQ/w640-h360/mbe81a.png)
 
 # Intro 
-We are using a custom item which is based off a snowball. The EmojiEntity can be thrown like a snowball, randomly producing either a happy face projectile or a grumpy face projectile. When the projectile hits its target, it applies a potion effect. We will customise the behaviour that is executed when the item hits other entities. The code has been modified from the original MBE code so make sure you have the new files.
+We are using a custom item which is based off a snowball. The EmojiEntity can be thrown like a snowball, randomly producing either a happy face projectile or a grumpy face projectile. When the projectile hits its target, it applies a potion effect. We will customise the behaviour that is executed when the item hits other entities. The code has been modified from the original MBE code so make sure you have the new files (see setup instructions)
 
-Debug the project in Eclipse for these tasks. You can pause (at breakpoints), edit the code and then hit Play to continue - you do not need to rebuild when you make changes. (so long as Project -> Build automatically is selected). 
+Debug the project in Eclipse for these tasks. Make sure Project -> Build automatically is selected. While working on this task, you can pause at breakpoints, edit the code and then hit Play to continue - you do not need to restart Minecraft when you make changes. 
 
 You will be working in the `EmojiEntity.java` file only. You only need to look inside the `protected void onImpact(RayTraceResult rayTraceResult)` method.
 
 ![screenshot showing EmojiEntity.java file in project hierarchy](images/emoji_entity_file.PNG)
+
+# Setup
+Copy [EmojiEntity.java](https://cdn.jsdelivr.net/gh/kmcnaught/MinecraftByExample@6ad9da51751eb63ee3e73021f7921b282c89465e/src/main/java/minecraftbyexample/mbe81_entity_projectile/EmojiEntity.java) and [EmojiItem.java](https://cdn.jsdelivr.net/gh/kmcnaught/MinecraftByExample@6ad9da51751eb63ee3e73021f7921b282c89465e/src/main/java/minecraftbyexample/mbe81_entity_projectile/EmojiItem.java) into:
+
+MinecraftByExample/src/main/java/minecraftbyexample/mbe81_entity_projectile/EmojiEntity.java
 
 # Tasks
 ## A - Baseline - get started
