@@ -43,8 +43,7 @@ Your first task is to navigate and read my code to figure out the class hierarch
 2. To investigate, we will look in the `Egg` class. Use the **"Open type"** key and type "Egg" to open the file (this may seem like a lot of effort here but will be invaluable in a big Minecraft project)
 3. In `Egg.java`, select the `numberOfUnhatchedEggs` variable (place the cursor anywhere in the variable name). Press `References` on the navigation keyboard to find all the places in the project where the variable is referenced. Look in the Eclipse "Search" window - you may need to expand the hierarchy, then double click any of the references to jump right there. Where is the bug?
 
-![references shown in search window](images/eclipse_search_references.PNG)
-![screenshot showing EmojiEntity.java file in project hierarchy](images/emoji_entity_file.PNG)
+![screenshot showing references in search window](images/eclipse_search_references.PNG)
 
 3. Fix the bug by removing the line of code where this is set to `-999` 
 4. Do you think it's weird that an unrelated utility function could change the `numberOfUnhatchedEggs`? What could have been done differently in the `Egg` class definition to prevent this? Make this change if you can. 
