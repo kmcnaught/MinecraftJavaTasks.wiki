@@ -8,8 +8,10 @@ In this task you will practise:
 Later we can modify this code to practise more concepts, such as data structures and algorithms. 
 
 # Setup 
-- Update the Optikey Coder keyboards with the keyboards here: [keyboard_update_02_eggs.zip](files/keyboard_update_02_eggs.zip)
-- Download the code folder and import into eclipse (you may wish to start a new workspace or import into an existing project, but best not to use the Minecraft workspace):  [code_02_eggs.zip](files/code_02_eggs.zip)
+- Update the Optikey Coder keyboards with the keyboards here: 
+[keyboard_update_02_eggs.zip](files/keyboard_update_02_eggs.zip)
+- Download the code folder and import into eclipse (you may wish to start a new workspace or import into an existing project, but best not to use the Minecraft workspace):  
+[code_02_eggs.zip](files/code_02_eggs.zip)
 - Open `Program.java` in Eclipse - this contains our `main` method
 - You will use the new navigation shortcuts in Optikey Coder - you get to these via the 🗺️ map key
 
@@ -30,8 +32,10 @@ Your first task is to navigate and read my code to figure out the class hierarch
 2. Why is there still an unhatched egg afterward? Step into each of the `egg[i].hatch()` calls to find out, looking at the value of `numberOfUnhatchedEggs` each time.
 
 ## C - Understanding `static` variables
-1. What happens if you make remove the `static` modifier from `numberOfUnhatchedEggs`? Does this make sense to you? Put it back afterward.
-2. What do you think would happen if you made the egg's `colour` variable `static`? Write down your prediction and then try it out. Look carefully at the console output as you run through the program again. Remove `static` afterward. 
+1. What happens if you remove the `static` modifier from `numberOfUnhatchedEggs`? Does this make sense to you? 
+   - Put `static` back in afterward.
+2. What do you think would happen if you made the egg's `colour` variable `static`? Write down your prediction and then try it out. Look carefully at the console output as you run through the program again. 
+   - Remove `static` afterward. 
 
 ## D - more navigation practise - and a bug!
 (use the specified shortcut keys to do this)
