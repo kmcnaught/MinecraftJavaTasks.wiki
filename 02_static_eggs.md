@@ -9,6 +9,9 @@ Later we can modify this code to practise more concepts, such as data structures
 
 # Setup 
 - Update the Optikey Coder keyboards with these two changed/new files:
+
+[keyboard_update_02_eggs.zip](files/keyboard_update_02_eggs.zip)
+
 - Download the code folder and import into eclipse (you may wish to start a new workspace or import into an existing project, but best not to use the Minecraft workspace)
 - Open `Program.java` in Eclipse - this contains our `main` method
 - You will use the new navigation shortcuts in Optikey Coder - you get to these via the 🗺️ map key
