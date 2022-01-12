@@ -23,6 +23,29 @@ Your first task is to navigate and read my code to figure out the class hierarch
 3. Use "Go to" to open `ChickenEgg.java` automatically and jump straight to the constructor definition. 
 4. Now select `Egg` from `extends Egg` and use "Go to" again to see the base class definition.
 5. This is an `abstract` class. What does that mean in this situation? What does it prevent you from doing?
-6. Take a look at the `numberOfIntactEggs` variable. What do you think this is doing? The variable is `static` - why?
-7. Press the back arrow 
+6. Take a look at the `numberOfUnhatchedEggs` variable. What do you think this is doing? The variable is `static` - why?
+7. Keep pressing the back arrow in the navigation keyboard until you get back to the `main` function in `Program.java`
+
+## Modifying the code
+1. Currently there is a coin toss to decide whether an egg is hatched. Change this so all eggs are hatched instead. Check the console output again.
+2. Why is there still an unhatched egg afterward? Step into each of the `egg[i].hatch()` calls to find out, looking at the value of `numberOfUnhatchedEggs` each time.
+
+## Understanding `static` variables
+1. What happens if you make remove the `static` modifier from `numberOfUnhatchedEggs`? Does this make sense to you? Put it back afterward.
+2. What do you think would happen if you made the egg's `colour` variable `static`? Write down your prediction and then try it out. Look carefully at the console output as you run through the program again. Remove `static` afterward. 
+
+## Finding a bug!
+(use the specified shortcut keys to do this, for navigation practise)
+1. Uncomment the last chunk of code. Run through the program. Something is broken with `numberOfUnhatchedEggs` !
+2. To investigate, go to the `Egg` class and select the `numberOfUnhatchedEggs` variable (place the cursor anywhere in the variable name). Someone must be setting this to -999. Press `References` on the navigation keyboard to find all the places in the project where the variable is referenced. Look in the Eclipse "Search" window - you may need to expand the hierarchy, then double click any of the references to jump right there. 
+
+![references shown in search window](images/eclipse_search_references.PNG)
+
+3. Fix the bug by removing the unnecessary line of code. 
+4. Do you think it's weird that an unrelated utility function could change the `numberOfUnhatchedEggs`? What could have been done differently in the `Egg` class definition to prevent this? Make this change if you can. 
+
+## More `static` usage
+1. The `UtilityFunctions` class only contains `static` methods. Why is this?
+2. Remove the `static` modifier on `SayHello`. This will create a compile error in `Program.java`. Can you change the code so you can still call the `SayHello()` function? Which version do you think is better?
+
 
