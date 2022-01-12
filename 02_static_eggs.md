@@ -34,10 +34,11 @@ Your first task is to navigate and read my code to figure out the class hierarch
 1. What happens if you make remove the `static` modifier from `numberOfUnhatchedEggs`? Does this make sense to you? Put it back afterward.
 2. What do you think would happen if you made the egg's `colour` variable `static`? Write down your prediction and then try it out. Look carefully at the console output as you run through the program again. Remove `static` afterward. 
 
-## Finding a bug!
-(use the specified shortcut keys to do this, for navigation practise)
+## More navigation practise - and a bug!
+(use the specified shortcut keys to do this)
 1. Uncomment the last chunk of code. Run through the program. Something is broken with `numberOfUnhatchedEggs` !
-2. To investigate, go to the `Egg` class and select the `numberOfUnhatchedEggs` variable (place the cursor anywhere in the variable name). Someone must be setting this to -999. Press `References` on the navigation keyboard to find all the places in the project where the variable is referenced. Look in the Eclipse "Search" window - you may need to expand the hierarchy, then double click any of the references to jump right there. 
+2. To investigate, we will look in the `Egg` class. Use the "Open type" key and type "Egg" to open the file (this seems like a lot of effort in a small project but will be invaluable in a big Minecraft project)
+3. In `Egg.java`, select the `numberOfUnhatchedEggs` variable (place the cursor anywhere in the variable name). Someone must be setting this to -999. Press `References` on the navigation keyboard to find all the places in the project where the variable is referenced. Look in the Eclipse "Search" window - you may need to expand the hierarchy, then double click any of the references to jump right there. 
 
 ![references shown in search window](images/eclipse_search_references.PNG)
 
